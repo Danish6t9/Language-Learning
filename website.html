@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguify - Language Learning</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="menu-bar">
+        <div class="logo">Linguify</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#languages">Languages</a></li>
+            <li><a href="#flashcards">Flashcards</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page-container">
+        <h2>Welcome to Linguify</h2>
+        <p>Learn languages interactively. Explore vocabulary, flip flashcards, and test yourself with quizzes!</p>
+    </section>
+
+    <section id="languages" class="page-container">
+        <h2>Languages We Offer</h2>
+        <div class="language-buttons">
+            <button onclick="selectLanguage('english')">English</button>
+            <button onclick="selectLanguage('urdu')">Urdu</button>
+            <button onclick="selectLanguage('spanish')">Spanish</button>
+            <button onclick="selectLanguage('turkish')">Turkish</button>
+            <button onclick="selectLanguage('german')">German</button>
+            <button onclick="selectLanguage('chinese')">Chinese</button>
+        </div>
+    </section>
+
+    <section id="flashcards" class="page-container">
+        <h2>Flashcards</h2>
+        <div id="flashcard-container">
+            <div id="flashcard" onclick="flipCard()">Click to Flip</div>
+        </div>
+        <div class="flashcard-controls">
+            <button onclick="prevCard()">Previous</button>
+            <button onclick="nextCard()">Next</button>
+        </div>
+    </section>
+
+    <section id="quiz" class="page-container">
+        <h2>Quiz</h2>
+        <p>Select a language and test your knowledge!</p>
+        <button onclick="startQuiz()" class="start-quiz-btn">Start Quiz</button>
+
+        <div id="quiz-score">
+            <p>Correct: <span id="correct-score">0</span></p>
+            <p>Total Answered: <span id="total-score">0</span></p>
+        </div>
+
+        <div id="quiz-container"></div>
+    </section>
+
+    <section id="contact" class="page-container">
+        <h2>Contact Us</h2>
+        <p>Reach out anytime — we're here to help you!</p> 
+    </section>
+
+    <footer>
+        © 2025 Linguify
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

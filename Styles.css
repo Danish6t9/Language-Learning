@@ -1,0 +1,231 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #FF6B6B, #FFD93D);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.menu-bar {
+    background-color: rgba(217, 83, 83, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links li a::after {
+    content: '';
+    display: block;
+    height: 3px;
+    width: 0%;
+    background: #FFD93D;
+    transition: 0.3s;
+    border-radius: 2px;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+}
+
+/* Sections */
+.page-container {
+    padding: 60px 20px;
+    text-align: center;
+    margin: 20px auto;
+    max-width: 1000px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.page-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color: #D95353;
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #D95353;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Language Buttons */
+.language-buttons button {
+    margin: 10px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #FF6B6B, #FFD93D);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.language-buttons button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Flashcards */
+#flashcard-container {
+    margin-top: 30px;
+}
+
+#flashcard {
+    margin: auto;
+    padding: 60px;
+    width: 320px;
+    height: 220px;
+    background: linear-gradient(135deg, #FFD93D, #FF6B6B);
+    color: #fff;
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    transition: transform 0.3s, background 0.3s, box-shadow 0.3s;
+}
+
+#flashcard:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Flashcard Controls */
+.flashcard-controls button {
+    margin: 15px;
+    padding: 12px 20px;
+    background: #D95353;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.flashcard-controls button:hover {
+    background: #FF6B6B;
+    transform: scale(1.05);
+}
+
+/* Quiz Buttons */
+.start-quiz-btn {
+    margin: 15px;
+    padding: 12px 25px;
+    background: #FFD93D;
+    color: #D95353;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-quiz-btn:hover {
+    background: #FF6B6B;
+    color: white;
+    transform: scale(1.05);
+}
+
+#quiz-container button {
+    margin: 10px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #FF6B6B, #FFD93D);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#quiz-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Quiz Score */
+#quiz-score {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #D95353;
+}
+
+/* Footer */
+footer {
+    background-color: #D95353;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+    margin-top: 50px;
+}
+
+/* Smooth button animation */
+button {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 80%;
+    background-color: #eee;
+    border-radius: 10px;
+    margin: 20px auto;
+    height: 25px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(135deg, #FF6B6B, #FFD93D);
+    border-radius: 10px;
+    text-align: center;
+    line-height: 25px;
+    color: #fff;
+    font-weight: bold;
+    transition: width 0.5s ease-in-out;
+}
+
+
